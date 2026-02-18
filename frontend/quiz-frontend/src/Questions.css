@@ -1,0 +1,22 @@
+/* Timer */
+.timer {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #ff5733;
+  }
+  
+  /* Correct / Incorrect highlight */
+  .correct {
+    background-color: #d4edda;
+    border-radius: 4px;
+    padding: 3px;
+  }
+  
+  .incorrect {
+    background-color: #f8d7da;
+    border-radius: 4px;
+    padding: 3px;
+  }
+  
